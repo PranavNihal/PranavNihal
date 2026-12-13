@@ -17,7 +17,7 @@ I'm a second-year CS student who enjoys working close to the metal — from x86 
  
 | Project | What it does |
 |--------|--------------|
-| [Machine Learning Library in C](https://github.com/PranavNihal/Machine-Learning) | A zero-dependency neural network engine built from scratch in C11 — flat row-major tensors, backpropagation, PyTorch numerical parity, and hardware-profiled benchmarks reaching 87.96 GB/s on vectorized SGD updates || [Blue Green Drought](https://github.com/PranavNihal/Blue-Green-Drought) | Analyzes satellite imagery of Earth to predict water scarcity before it becomes visible — Runner-Up at 418 Hackathon |
+| [Machine Learning Library in C](https://github.com/PranavNihal/Machine-Learning) |Pure C11 neural network engine built from scratch using flat row-major arrays, verified against PyTorch, and benchmarked up to 87.96 GB/s on SGD updates. || [Blue Green Drought](https://github.com/PranavNihal/Blue-Green-Drought) | Analyzes satellite imagery of Earth to predict water scarcity before it becomes visible — Runner-Up at 418 Hackathon |
 | [Bolzano's Theorem](https://github.com/PranavNihal/Bolzano-s-Theorem) | Root-finding in Python using both linear and bisection search, built on the Intermediate Value Theorem |
  
 ---
